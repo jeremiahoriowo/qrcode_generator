@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+    font-family: sans-serif;
+}
+
+body{
+    border-image-source: linear-gradient(90deg,rgba(0, 0, 0, 0.675), rgba(0, 0, 168, 0.292));
+    border-image-slice: fill 1;
+    
+    background-image: url("asset/img/planet-earth2.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    /* gap: 2em; */
+}
+
+.content{
+    color: white;
+}
+
+.mini-content{
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+.main-text{
+    font-size: 4em;
+    font-weight: bold;
+    margin: .2em 0;
+    background-image: linear-gradient(45deg,purple,orange);
+    background-clip: text;
+    color: transparent;
+}
+
+.second{
+    font-size: 4em;
+    font-weight: bold;
+    margin: .2em 0;
+}
+
+.qr-link{
+    border-image-source: linear-gradient(180deg,rgba(31, 40, 81, 0.675), rgba(146, 27, 79, 0.468));
+    border-image-width: 10px;
+    border-image-slice:  1;
+    background-color: #111629;
+    width: 450px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.qr-container{
+    margin-bottom: 60px;
+}
+.title{
+    color: #3762e4;
+    margin-bottom: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.wrapper{
+    width: 370px;
+    max-width: 100%;
+    position: relative;
+}
+
+.wrapper input{
+    width: 100%;
+    background: rgba(0, 0, 0, 0.297);
+    border: 2px solid #3762e4;
+    border-radius: 10px;
+    padding: 18px 0px 18px 10px;
+    color: white;
+}
+
+.wrapper input:focus{
+    border: none;
+}
+
+.wrapper button{
+    height: 80%;
+    background-color: #3762e4;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    /* aspect-ratio: 1; */
+    position: absolute;
+    padding: 0 25px;
+    right: -7px;
+    top: 10%;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 12px;
+}
+.wrapper button:hover{
+    background-color: #5279ee;
+}
+
+#qrCodeContainer{
+    display: none;
+}
+
+.qr-code{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.circle{
+     border: 20px solid #3762e450;
+     border-radius: 50%;
+}
+
+#qrcode{
+ border: 20px solid white;
+ border-radius: 10px;
+ width: 128px;
+}
+
+.btns{
+    margin-top: 30px;
+}
+
+.btn{
+    background-color: #3762e4;
+     border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 11px;
+    padding: 12px 25px;
+}

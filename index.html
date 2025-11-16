@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qr Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="content">
+            <p class="mini-content">JavaScript Developer Project</p>
+            <h1 class="main-text">QR CODE</h1>
+            <h1 class="second">Generator</h1>
+            <p class="soft-text">JS .HTML.CSS</p>
+        </div>
+        <div class="qr-link">
+            <div id="qrContainer" class="qr-container">
+                <div class="title">
+                    <img src="" alt="">
+                    <h3>QRCODE</h3>
+                </div>
+                <div class="add-link">
+                    <div class="wrapper">
+                        <input id="qr-text" type="text">
+                        <button id="qr-btn" class="">QR code</button>
+                    </div>
+                </div>
+            </div>
+            <div id="qrCodeContainer">
+                <div class="qr-code">
+                <div class="circle"><div id="qrcode"></div></div>
+                
+                <div class="btns">
+                    <button class="btn">Download</button>
+                    <button class="btn">Share</button>
+                </div>
+            </div>
+            </div>
+            
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>
+        let button = document.getElementById('qr-btn');
+        let input = document.getElementById('qr-text');
+        let inputContainer = document.getElementById('qrContainer');
+        let qrContainer = document.getElementById('qrCodeContainer');
+
+        button.addEventListener('click', () =>{
+            if (input.value) {
+                inputContainer.style.display = 'none';
+                qrContainer.style.display = 'flex';
+                const qrCode = new QRCode(document.getElementById("qrcode"), {
+                text: input.value,
+                width: 128,
+                height: 128,
+                });
+            }
+            
+        })
+
+    </script>
+</body>
+
+</html>
